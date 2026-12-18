@@ -1,0 +1,1523 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أحلام وخطط 2027 | مخطط نور</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- html2canvas for saving Vision Board as image -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <!-- Google Fonts: Cairo, Tajawal, Amiri -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Cairo', 'Tajawal', 'sans-serif'],
+            serif: ['Amiri', 'serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --primary: #6b2737;
+      --primary-light: #f4eaec;
+      --primary-border: #d9b8bf;
+      --paper-bg: #fcfaf6;
+      --desk-bg: #f1ebe4;
+      --ink: #2c2426;
+      --ink-muted: #7a6b6f;
+      --gold: #c9a86a;
+    }
+
+    /* Themes */
+    [data-theme="bordeaux"] {
+      --primary: #6b2737;
+      --primary-light: #f4eaec;
+      --primary-border: #d9b8bf;
+      --desk-bg: #f1ebe4;
+    }
+    [data-theme="lavender"] {
+      --primary: #6d597a;
+      --primary-light: #f2eef6;
+      --primary-border: #d4c8de;
+      --desk-bg: #ede9f2;
+    }
+    [data-theme="yellow"] {
+      --primary: #9c7a26;
+      --primary-light: #faf5e4;
+      --primary-border: #e5d5a3;
+      --desk-bg: #f4f0e4;
+    }
+    [data-theme="pink"] {
+      --primary: #b56576;
+      --primary-light: #faedf0;
+      --primary-border: #e8c3cb;
+      --desk-bg: #f5eaed;
+    }
+    [data-theme="navy"] {
+      --primary: #223859;
+      --primary-light: #eaf0f7;
+      --primary-border: #b8c9de;
+      --desk-bg: #e6ecf2;
+    }
+
+    body {
+      background-color: var(--desk-bg);
+      background-image: radial-gradient(rgba(0, 0, 0, 0.045) 1px, transparent 1px);
+      background-size: 22px 22px;
+      color: var(--ink);
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Patterns for notebook header / canvas */
+    .pattern-plain {
+      background-image: none;
+    }
+    .pattern-stripes {
+      background-image: repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 18px,
+        rgba(0, 0, 0, 0.03) 18px,
+        rgba(0, 0, 0, 0.03) 36px
+      );
+    }
+    .pattern-dots {
+      background-image: radial-gradient(rgba(0, 0, 0, 0.09) 1.2px, transparent 1.2px);
+      background-size: 16px 16px;
+    }
+    .pattern-grid {
+      background-image:
+        linear-gradient(rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+
+    /* Paper lines inside notebook */
+    .paper-sheet {
+      background-color: var(--paper-bg);
+      box-shadow:
+        0 20px 50px rgba(44, 36, 38, 0.10),
+        0 4px 12px rgba(44, 36, 38, 0.05),
+        inset -2px 0 6px rgba(0,0,0,0.03);
+    }
+
+    /* Realistic Gold Spiral Rings */
+    .spiral-ring-vertical {
+      width: 28px;
+      height: 10px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #f3e0b5 0%, #c9a255 45%, #8f6b29 100%);
+      box-shadow: 0 2px 3px rgba(0,0,0,0.22);
+      position: relative;
+    }
+    .spiral-ring-vertical::after {
+      content: '';
+      position: absolute;
+      left: 2px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #4a3f3c;
+      opacity: 0.45;
+    }
+
+    /* Cover styles */
+    .cover-bordeaux {
+      background-color: #f6ebe9;
+      background-image:
+        radial-gradient(circle at 8% 12%, transparent 32px, #6b2737 33px, #6b2737 46px, transparent 47px),
+        radial-gradient(circle at 92% 88%, transparent 55px, #6b2737 56px, #6b2737 69px, transparent 70px),
+        radial-gradient(circle at 95% 22%, transparent 70px, #6b2737 71px, #6b2737 83px, transparent 84px);
+    }
+    .cover-pink-gold {
+      background: linear-gradient(145deg, #fbf0f2 0%, #f5e2e6 100%);
+      background-image: repeating-linear-gradient(
+        90deg,
+        transparent,
+        transparent 10px,
+        rgba(181, 101, 118, 0.04) 10px,
+        rgba(181, 101, 118, 0.04) 20px
+      );
+    }
+    .cover-blue-stripes {
+      background-color: #fdfbf7;
+      background-image: repeating-linear-gradient(
+        90deg,
+        #dbe6f2 0px,
+        #dbe6f2 34px,
+        #fcfaf3 34px,
+        #fcfaf3 68px
+      );
+    }
+    .cover-navy {
+      background: linear-gradient(160deg, #273e61 0%, #1c2e4a 100%);
+    }
+    .cover-floral {
+      background-color: #fcf9f2;
+      background-image:
+        radial-gradient(#e8bcc2 3px, transparent 3px),
+        radial-gradient(#b5c2a8 2.5px, transparent 2.5px);
+      background-size: 44px 44px;
+      background-position: 0 0, 22px 22px;
+    }
+
+    /* Theme helper classes */
+    .bg-theme { background-color: var(--primary); }
+    .bg-theme-light { background-color: var(--primary-light); }
+    .text-theme { color: var(--primary); }
+    .border-theme { border-color: var(--primary-border); }
+    .border-theme-strong { border-color: var(--primary); }
+
+    /* Side tabs */
+    .side-tab {
+      transition: all 0.2s ease;
+    }
+    .side-tab.active {
+      background-color: var(--primary) !important;
+      color: #ffffff !important;
+      transform: translateX(-4px);
+      box-shadow: -3px 3px 10px rgba(0,0,0,0.12);
+    }
+
+    /* Vision board item */
+    .vb-item {
+      position: absolute;
+      cursor: grab;
+      user-select: none;
+      touch-action: none;
+      transition: box-shadow 0.15s ease;
+    }
+    .vb-item:active {
+      cursor: grabbing;
+    }
+    .vb-item.selected {
+      outline: 2px dashed var(--primary);
+      outline-offset: 4px;
+      z-index: 50 !important;
+    }
+    .vb-controls {
+      display: none;
+    }
+    .vb-item.selected .vb-controls {
+      display: flex;
+    }
+
+    /* Washi tape */
+    .washi-tape {
+      background-color: rgba(242, 206, 212, 0.72);
+      background-image: repeating-linear-gradient(
+        45deg,
+        transparent,
+        transparent 6px,
+        rgba(255,255,255,0.35) 6px,
+        rgba(255,255,255,0.35) 12px
+      );
+      box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(107, 39, 55, 0.22); border-radius: 999px; }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fadeInUp 0.28s ease-out forwards;
+    }
+
+    /* Print styling */
+    @media print {
+      body { background: #fff !important; }
+      .no-print { display: none !important; }
+      .paper-sheet { box-shadow: none !important; }
+    }
+  </style>
+</head>
+<body data-theme="bordeaux" class="antialiased selection:bg-rose-200 selection:text-rose-950">
+
+  <!-- Toast notification container -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[200] hidden bg-[#2c2426] text-white text-sm px-5 py-2.5 rounded-full shadow-xl transition-all"></div>
+
+  <!-- ========================================================= -->
+  <!-- 1. COVER SCREEN (الغلاف)                                  -->
+  <!-- ========================================================= -->
+  <section id="coverScreen" class="min-h-screen flex flex-col items-center justify-center p-4 sm:p-8 transition-all">
+    <div class="text-center mb-5">
+      <span class="inline-block px-4 py-1 rounded-full bg-white/80 text-theme border border-theme text-xs font-semibold shadow-sm mb-2">
+        نسخة شخصية • 2027
+      </span>
+      <h1 class="text-xl sm:text-2xl font-bold text-[#3b2f32]">اختر غلافك</h1>
+    </div>
+
+    <!-- Notebook Cover Container -->
+    <div class="relative flex items-stretch max-w-md w-full mx-auto">
+      <!-- Gold Spiral Binding on Right Edge (RTL) -->
+      <div class="hidden sm:flex flex-col justify-between py-6 -ml-3.5 z-20 pointer-events-none" id="coverSpiral"></div>
+
+      <!-- Main Cover Body -->
+      <div id="notebookCover" class="cover-bordeaux relative w-full min-h-[470px] sm:min-h-[520px] rounded-l-3xl rounded-r-xl shadow-2xl border border-white/60 flex flex-col items-center justify-center p-8 transition-all duration-300 overflow-hidden">
+        <!-- Decorative inner border for navy cover -->
+        <div id="coverNavyStitch" class="hidden absolute inset-4 border-2 border-dashed border-white/45 rounded-2xl pointer-events-none"></div>
+        <!-- Decorative inner frame for floral cover -->
+        <div id="coverFloralFrame" class="hidden absolute inset-5 border border-[#b5c2a8] rounded-2xl bg-[#fcf9f2]/85 pointer-events-none"></div>
+
+        <!-- Tiny stars for bordeaux -->
+        <div id="coverStars" class="pointer-events-none">
+          <span class="absolute top-12 right-16 text-theme text-xl">✦</span>
+          <span class="absolute bottom-20 left-12 text-theme text-lg">✦</span>
+          <span class="absolute top-24 left-10 text-theme text-sm opacity-75">✧</span>
+          <span class="absolute bottom-14 right-14 text-theme text-sm opacity-75">✦</span>
+        </div>
+
+        <!-- Central Title Plate -->
+        <div id="coverLabel" class="relative z-10 bg-[#fcfaf6]/95 border-2 border-[#6b2737] rounded-2xl px-8 py-7 text-center shadow-lg max-w-[260px] w-full">
+          <p class="font-serif text-3xl sm:text-4xl font-bold text-[#6b2737] leading-snug">أحلام وخطط</p>
+          <p class="text-sm font-semibold tracking-widest text-[#7a6b6f] mt-1">2027</p>
+          <div class="w-10 h-0.5 bg-[#c9a86a] mx-auto my-3 rounded-full"></div>
+          <p id="coverOwnerName" class="font-serif text-2xl font-bold text-[#2c2426]">نور</p>
+        </div>
+
+        <!-- Open Planner Button -->
+        <button onclick="openPlanner()" class="relative z-10 mt-10 px-8 py-3 rounded-full bg-white/95 hover:bg-white text-theme font-bold text-sm shadow-md border border-theme hover:scale-105 active:scale-95 transition-all flex items-center gap-2">
+          <span>فتح المخطط</span>
+          <span class="text-base">←</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Cover Style Selector -->
+    <div class="mt-6 flex flex-wrap items-center justify-center gap-2.5 bg-white/75 backdrop-blur px-4 py-3 rounded-2xl border border-black/5 shadow-sm">
+      <button onclick="setCoverStyle('bordeaux')" data-cover-btn="bordeaux" class="cover-choice flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border border-transparent hover:bg-white transition">
+        <span class="w-3.5 h-3.5 rounded-full bg-[#6b2737] border border-black/10"></span> عنابي
+      </button>
+      <button onclick="setCoverStyle('pink-gold')" data-cover-btn="pink-gold" class="cover-choice flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border border-transparent hover:bg-white transition">
+        <span class="w-3.5 h-3.5 rounded-full bg-[#e8c3cb] border border-[#c9a86a]"></span> وردي وذهبي
+      </button>
+      <button onclick="setCoverStyle('blue-stripes')" data-cover-btn="blue-stripes" class="cover-choice flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border border-transparent hover:bg-white transition">
+        <span class="w-3.5 h-3.5 rounded-full bg-[#b8c9de] border border-black/10"></span> أزرق مخطط
+      </button>
+      <button onclick="setCoverStyle('navy')" data-cover-btn="navy" class="cover-choice flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border border-transparent hover:bg-white transition">
+        <span class="w-3.5 h-3.5 rounded-full bg-[#223859] border border-black/10"></span> كحلي كلاسيك
+      </button>
+      <button onclick="setCoverStyle('floral')" data-cover-btn="floral" class="cover-choice flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold border border-transparent hover:bg-white transition">
+        <span class="w-3.5 h-3.5 rounded-full bg-[#dce3d4] border border-[#e8bcc2]"></span> زهور هادئة
+      </button>
+    </div>
+  </section>
+
+  <!-- ========================================================= -->
+  <!-- 2. MAIN PLANNER SHELL                                     -->
+  <!-- ========================================================= -->
+  <main id="plannerApp" class="hidden min-h-screen py-4 px-2 sm:px-6 lg:px-10 max-w-6xl mx-auto">
+    <!-- Top tiny bar -->
+    <div class="no-print flex items-center justify-between mb-3 px-2">
+      <button onclick="showCover()" class="text-xs font-semibold text-[#7a6b6f] hover:text-theme flex items-center gap-1.5 bg-white/70 px-3 py-1.5 rounded-full border border-black/5">
+        <span>↗</span> الغلاف
+      </button>
+      <div class="flex items-center gap-2">
+        <button onclick="openOnboarding()" class="text-xs font-semibold text-theme bg-white/80 hover:bg-white px-3 py-1.5 rounded-full border border-theme transition">
+          ✨ إعداد الأهداف والتذكيرات
+        </button>
+      </div>
+    </div>
+
+    <!-- Notebook Frame with Spiral + Side Tabs -->
+    <div class="relative flex flex-col lg:flex-row items-stretch">
+
+      <!-- Side Tabs (Horizontal on mobile, Vertical on left edge for desktop RTL) -->
+      <nav class="no-print flex lg:flex-col gap-1.5 overflow-x-auto lg:overflow-visible pb-2 lg:pb-0 lg:pt-12 lg:order-2 lg:-mr-2 z-20 px-1 lg:px-0">
+        <button onclick="switchTab('today')" data-tab="today" class="side-tab active whitespace-nowrap px-4 py-2.5 lg:py-3.5 lg:px-3.5 rounded-xl lg:rounded-l-2xl lg:rounded-r-none bg-[#f7f2eb] text-[#5e5154] text-xs font-bold border border-black/5 shadow-sm flex items-center gap-1.5">
+          <span>اليوم</span>
+        </button>
+        <button onclick="switchTab('schedule')" data-tab="schedule" class="side-tab whitespace-nowrap px-4 py-2.5 lg:py-3.5 lg:px-3.5 rounded-xl lg:rounded-l-2xl lg:rounded-r-none bg-[#efe8dc] text-[#5e5154] text-xs font-bold border border-black/5 shadow-sm flex items-center gap-1.5">
+          <span>خطتك اليومية</span>
+        </button>
+        <button onclick="switchTab('week')" data-tab="week" class="side-tab whitespace-nowrap px-4 py-2.5 lg:py-3.5 lg:px-3.5 rounded-xl lg:rounded-l-2xl lg:rounded-r-none bg-[#e8ecf2] text-[#5e5154] text-xs font-bold border border-black/5 shadow-sm flex items-center gap-1.5">
+          <span>الأسبوع</span>
+        </button>
+        <button onclick="switchTab('goals')" data-tab="goals" class="side-tab whitespace-nowrap px-4 py-2.5 lg:py-3.5 lg:px-3.5 rounded-xl lg:rounded-l-2xl lg:rounded-r-none bg-[#f5e6e8] text-[#5e5154] text-xs font-bold border border-black/5 shadow-sm flex items-center gap-1.5">
+          <span>أهدافي</span>
+        </button>
+        <button onclick="switchTab('vision')" data-tab="vision" class="side-tab whitespace-nowrap px-4 py-2.5 lg:py-3.5 lg:px-3.5 rounded-xl lg:rounded-l-2xl lg:rounded-r-none bg-[#eee9f2] text-[#5e5154] text-xs font-bold border border-black/5 shadow-sm flex items-center gap-1.5">
+          <span>لوحتي</span>
+        </button>
+        <button onclick="switchTab('settings')" data-tab="settings" class="side-tab whitespace-nowrap px-4 py-2.5 lg:py-3.5 lg:px-3.5 rounded-xl lg:rounded-l-2xl lg:rounded-r-none bg-[#ebe6de] text-[#5e5154] text-xs font-bold border border-black/5 shadow-sm flex items-center gap-1.5">
+          <span>المزيد</span>
+        </button>
+      </nav>
+
+      <!-- Main Spiral + Paper Container -->
+      <div class="relative flex flex-1 lg:order-1 min-w-0">
+        <!-- Spiral Binding on Right Edge -->
+        <div class="no-print hidden sm:flex flex-col justify-between py-10 -ml-3.5 z-30 pointer-events-none" id="mainSpiral"></div>
+
+        <!-- Paper Sheet -->
+        <div class="paper-sheet w-full rounded-3xl border border-black/5 overflow-hidden flex flex-col min-h-[760px]">
+
+          <!-- Header Area (Customizable Pattern) -->
+          <header id="notebookHeader" class="pattern-stripes bg-theme-light border-b border-theme px-5 sm:px-8 py-5 transition-all">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+              <!-- Date & Greeting -->
+              <div>
+                <div class="flex items-center gap-2.5 flex-wrap">
+                  <span class="bg-white/95 border border-theme rounded-2xl px-4 py-1.5 shadow-sm font-serif text-xl sm:text-2xl font-bold text-theme" id="headerDateLabel">
+                    الجمعة 18 ديسمبر 2026
+                  </span>
+                  <!-- Streak badge -->
+                  <span class="inline-flex items-center gap-1 bg-white/90 border border-amber-200 text-amber-900 px-3 py-1 rounded-full text-xs font-bold shadow-sm">
+                    🔥 <span id="streakCount">1</span> day streak
+                  </span>
+                </div>
+                <p class="mt-2.5 text-sm text-[#4f4245] font-medium">
+                  <span id="greetingText">مساء الخير، نور</span> • أختار الاستمرار بخطوات صغيرة كل يوم ✨
+                </p>
+              </div>
+
+              <!-- Completion Percentage Ring -->
+              <div class="flex items-center gap-3 bg-white/85 border border-theme rounded-2xl px-4 py-2 shadow-sm">
+                <div class="relative w-12 h-12">
+                  <svg class="w-12 h-12 -rotate-90" viewBox="0 0 36 36">
+                    <path class="text-black/10" stroke="currentColor" stroke-width="3.2" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                    <path id="progressRingPath" class="text-theme transition-all duration-500" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="0, 100" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                  </svg>
+                  <span id="progressRingText" class="absolute inset-0 flex items-center justify-center text-[11px] font-extrabold text-theme">0%</span>
+                </div>
+                <div class="text-xs leading-tight">
+                  <p class="font-bold text-[#3a2f32]">إنجاز اليوم</p>
+                  <p id="progressSummary" class="text-[#7a6b6f]">0 من 3 خطوات</p>
+                </div>
+              </div>
+            </div>
+          </header>
+
+          <!-- Dynamic Tab Content Body -->
+          <div class="p-5 sm:p-8 flex-1">
+
+            <!-- ==================== TAB: TODAY (اليوم) ==================== -->
+            <div id="tab-today" class="tab-panel animate-fade-in space-y-7">
+              <!-- Top 3 Steps -->
+              <section>
+                <div class="flex items-center justify-between mb-3">
+                  <div>
+                    <h2 class="text-lg font-bold text-[#2c2426] flex items-center gap-2">
+                      <span>خطوات اليوم الثلاث</span>
+                      <span class="text-xs font-normal bg-theme-light text-theme px-2.5 py-0.5 rounded-full border border-theme">Today's 3 Things</span>
+                    </h2>
+                    <p class="text-xs text-[#7a6b6f] mt-0.5">اضغط على الدائرة عند إنجاز كل خطوة، أو عدّل النص مباشرة.</p>
+                  </div>
+                </div>
+
+                <div id="todayStepsContainer" class="grid grid-cols-1 md:grid-cols-3 gap-3.5"></div>
+              </section>
+
+              <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Little Reminders -->
+                <section class="bg-white/80 rounded-2xl border border-black/5 p-5 shadow-sm">
+                  <div class="flex items-center justify-between mb-3.5">
+                    <h3 class="font-bold text-[#2c2426] flex items-center gap-2">
+                      <span>⏰</span> تذكيرات صغيرة
+                    </h3>
+                    <button onclick="openOnboarding(2)" class="text-xs text-theme font-semibold hover:underline">تعديل</button>
+                  </div>
+                  <div id="todayRemindersList" class="space-y-2"></div>
+                </section>
+
+                <!-- Daily Tracker: Mood + Water + Habits -->
+                <section class="bg-white/80 rounded-2xl border border-black/5 p-5 shadow-sm space-y-5">
+                  <h3 class="font-bold text-[#2c2426]">متابعة يومية</h3>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <!-- Mood -->
+                    <div class="bg-[#fcfaf6] rounded-xl p-3 border border-black/5">
+                      <p class="text-xs font-bold text-[#5e5154] mb-2">المزاج اليوم</p>
+                      <div id="moodContainer" class="flex items-center justify-between gap-1"></div>
+                    </div>
+                    <!-- Water -->
+                    <div class="bg-[#fcfaf6] rounded-xl p-3 border border-black/5">
+                      <div class="flex items-center justify-between mb-2">
+                        <p class="text-xs font-bold text-[#5e5154]">الماء</p>
+                        <span id="waterCountLabel" class="text-xs font-bold text-sky-600">0/8</span>
+                      </div>
+                      <div id="waterContainer" class="flex items-center justify-between gap-0.5"></div>
+                    </div>
+                  </div>
+
+                  <!-- Habits table -->
+                  <div>
+                    <p class="text-xs font-bold text-[#5e5154] mb-2">عادات الأسبوع</p>
+                    <div class="overflow-x-auto">
+                      <table class="w-full text-xs">
+                        <thead>
+                          <tr class="text-[#7a6b6f] border-b border-black/5">
+                            <th class="text-right py-1.5 font-semibold">العادة</th>
+                            <th class="py-1.5 w-7">س</th>
+                            <th class="py-1.5 w-7">ح</th>
+                            <th class="py-1.5 w-7">ن</th>
+                            <th class="py-1.5 w-7">ث</th>
+                            <th class="py-1.5 w-7">ر</th>
+                            <th class="py-1.5 w-7">خ</th>
+                            <th class="py-1.5 w-7">ج</th>
+                          </tr>
+                        </thead>
+                        <tbody id="habitsTableBody"></tbody>
+                      </table>
+                    </div>
+                  </div>
+                </section>
+              </div>
+
+              <!-- Notes & Gratitude -->
+              <section class="bg-white/80 rounded-2xl border border-black/5 p-5 shadow-sm">
+                <label for="dailyNoteInput" class="block font-bold text-[#2c2426] mb-1">
+                  ملاحظاتي <span class="text-xs font-normal text-[#7a6b6f]">• إنجاز صغير يستحق التذكر</span>
+                </label>
+                <textarea id="dailyNoteInput" rows="3" placeholder="ممتنة لـ... فكرة اليوم... أو إنجاز صغير أسعدني..." class="w-full mt-2 bg-[#fcfaf6] border border-theme rounded-xl p-3.5 text-sm focus:outline-none focus:ring-2 focus:ring-black/5 resize-none"></textarea>
+              </section>
+            </div>
+
+            <!-- ==================== TAB: SCHEDULE (خطتك اليومية) ==================== -->
+            <div id="tab-schedule" class="tab-panel hidden animate-fade-in space-y-5">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <h2 class="text-lg font-bold text-[#2c2426]">خطتك اليومية بالساعة</h2>
+                  <p class="text-xs text-[#7a6b6f]">وزّع يومك من 07:00 صباحاً حتى 23:00 مساءً وأضف مهامك بسهولة.</p>
+                </div>
+                <button onclick="openAddBlockModal('09:00')" class="bg-theme text-white text-xs font-bold px-4 py-2 rounded-full shadow-sm hover:opacity-95 transition">
+                  + إضافة مهمة لوقت محدد
+                </button>
+              </div>
+
+              <div id="scheduleTimeline" class="bg-white/85 rounded-2xl border border-black/5 divide-y divide-black/5 overflow-hidden shadow-sm"></div>
+            </div>
+
+            <!-- ==================== TAB: WEEK (الأسبوع والشهر) ==================== -->
+            <div id="tab-week" class="tab-panel hidden animate-fade-in space-y-6">
+              <!-- Weekly Strip -->
+              <section class="bg-white/85 rounded-2xl border border-black/5 p-5 shadow-sm">
+                <h2 class="font-bold text-[#2c2426] mb-3.5">نظرة الأسبوع</h2>
+                <div id="weeklyStrip" class="grid grid-cols-7 gap-2"></div>
+              </section>
+
+              <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Monthly Calendar -->
+                <section class="bg-white/85 rounded-2xl border border-black/5 p-5 shadow-sm">
+                  <div class="flex items-center justify-between mb-4">
+                    <h3 class="font-serif text-xl font-bold text-theme">كانون الأول / ديسمبر 2026 بنظرة</h3>
+                    <span class="text-xs text-[#7a6b6f]" id="monthlyCompletedLabel">1 يوم مكتمل</span>
+                  </div>
+                  <div class="grid grid-cols-7 text-center text-[11px] font-bold text-[#7a6b6f] mb-2">
+                    <div>ح</div><div>ن</div><div>ث</div><div>ر</div><div>خ</div><div>ج</div><div>س</div>
+                  </div>
+                  <div id="monthlyCalendarGrid" class="grid grid-cols-7 gap-1.5 text-center text-xs"></div>
+                </section>
+
+                <!-- Upcoming Events -->
+                <section class="bg-white/85 rounded-2xl border border-black/5 p-5 shadow-sm flex flex-col">
+                  <div class="flex items-center justify-between mb-3.5">
+                    <h3 class="font-bold text-[#2c2426]">قادم قريباً</h3>
+                  </div>
+                  <div id="upcomingEventsList" class="space-y-2.5 flex-1 mb-4"></div>
+                  <form onsubmit="addUpcomingEvent(event)" class="flex gap-2">
+                    <input id="newEventTitle" type="text" placeholder="موعد أو هدف قريب..." required class="flex-1 text-xs bg-[#fcfaf6] border border-theme rounded-xl px-3 py-2 focus:outline-none" />
+                    <input id="newEventDate" type="text" placeholder="مثلاً: 1 يناير" required class="w-28 text-xs bg-[#fcfaf6] border border-theme rounded-xl px-3 py-2 focus:outline-none" />
+                    <button type="submit" class="bg-theme text-white text-xs font-bold px-3.5 py-2 rounded-xl">إضافة</button>
+                  </form>
+                </section>
+              </div>
+            </div>
+
+            <!-- ==================== TAB: GOALS (أهدافي) ==================== -->
+            <div id="tab-goals" class="tab-panel hidden animate-fade-in space-y-5">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <h2 class="text-lg font-bold text-[#2c2426]">أهدافي لعام 2027</h2>
+                  <p class="text-xs text-[#7a6b6f]">تابع نسبة تقدم كل هدف وعدّل تركيزك الشهري.</p>
+                </div>
+                <button onclick="openAddGoalModal()" class="bg-theme text-white text-xs font-bold px-4 py-2 rounded-full shadow-sm hover:opacity-95 transition">
+                  + هدف جديد
+                </button>
+              </div>
+
+              <div id="goalsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+            </div>
+
+            <!-- ==================== TAB: VISION BOARD (لوحتي) ==================== -->
+            <div id="tab-vision" class="tab-panel hidden animate-fade-in space-y-4">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h2 class="text-lg font-bold text-[#2c2426]">مساحة تشبهك <span class="text-xs font-normal text-[#7a6b6f]">• هذه سنتي 2027</span></h2>
+                  <p class="text-xs text-[#7a6b6f]">اسحب أي عنصر لتحريكه، اضغط عليه لإظهار أدوات التكبير والتدوير والحذف.</p>
+                </div>
+              </div>
+
+              <!-- Toolbar -->
+              <div class="no-print flex flex-wrap items-center gap-2 bg-white/85 p-2.5 rounded-2xl border border-black/5 shadow-sm">
+                <button onclick="openImageModal()" class="px-3 py-1.5 rounded-xl bg-theme-light text-theme text-xs font-bold border border-theme hover:opacity-90 transition">+ صورة</button>
+                <button onclick="toggleStickerPicker()" class="px-3 py-1.5 rounded-xl bg-theme-light text-theme text-xs font-bold border border-theme hover:opacity-90 transition">+ ملصق</button>
+                <button onclick="addVisionText()" class="px-3 py-1.5 rounded-xl bg-theme-light text-theme text-xs font-bold border border-theme hover:opacity-90 transition">+ كلمات</button>
+                <button onclick="addWashiTape()" class="px-3 py-1.5 rounded-xl bg-theme-light text-theme text-xs font-bold border border-theme hover:opacity-90 transition">+ شريط</button>
+                <button onclick="cycleBoardStyle()" class="px-3 py-1.5 rounded-xl bg-white text-[#4f4245] text-xs font-bold border border-black/10 hover:bg-black/5 transition">شكل اللوحة</button>
+                <button onclick="saveBoardAsImage()" class="mr-auto px-3.5 py-1.5 rounded-xl bg-theme text-white text-xs font-bold shadow-sm hover:opacity-95 transition">حفظ كصورة</button>
+              </div>
+
+              <!-- Quick Sticker Picker -->
+              <div id="stickerPicker" class="hidden bg-white rounded-2xl border border-theme p-3 shadow-md flex flex-wrap gap-2">
+                <button onclick="addSticker('✨')" class="text-2xl p-1.5 hover:bg-theme-light rounded-xl">✨</button>
+                <button onclick="addSticker('💖')" class="text-2xl p-1.5 hover:bg-theme-light rounded-xl">💖</button>
+                <button onclick="addSticker('🎀')" class="text-2xl p-1.5 hover:bg-theme-light rounded-xl">🎀</button>
+                <button onclick="addSticker('🌸')" class="text-2xl p-1.5 hover:bg-theme-light rounded-xl">🌸</button>
+                <button onclick="addSticker('📚')" class="text-2xl p-1.5 hover:bg-theme-light rounded-xl">📚</button>
+                <button onclick="addSticker('✈️')" class="text-2xl p-1.5 hover:bg-theme-light rounded-xl">✈️</button>
+                <button onclick="addSticker('☕')" class="text-2xl p-1.5 hover:bg-theme-light rounded-xl">☕</button>
+                <button onclick="addSticker('🤍')" class="text-2xl p-1.5 hover:bg-theme-light rounded-xl">🤍</button>
+                <button onclick="addSticker('2027')" class="text-sm font-serif font-bold bg-theme text-white px-3 py-1 rounded-full self-center">2027</button>
+                <button onclick="addSticker('هذه سنتي')" class="text-xs font-bold bg-rose-100 text-rose-900 px-3 py-1 rounded-full self-center">هذه سنتي</button>
+              </div>
+
+              <!-- Interactive Canvas -->
+              <div id="visionCanvas" class="relative w-full h-[520px] sm:h-[580px] rounded-3xl border-2 border-dashed border-theme bg-[#fdfaf5] pattern-dots overflow-hidden shadow-inner" onclick="deselectVisionItem(event)">
+                <!-- Decorative background title -->
+                <div class="pointer-events-none select-none absolute inset-0 flex items-center justify-center opacity-[0.07]">
+                  <span class="font-serif text-6xl sm:text-8xl font-bold text-theme">هذه سنتي 2027</span>
+                </div>
+                <div id="visionItemsLayer" class="relative w-full h-full"></div>
+              </div>
+            </div>
+
+            <!-- ==================== TAB: SETTINGS (المزيد) ==================== -->
+            <div id="tab-settings" class="tab-panel hidden animate-fade-in space-y-6">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Personalization -->
+                <section class="bg-white/85 rounded-2xl border border-black/5 p-5 shadow-sm space-y-4">
+                  <h3 class="font-bold text-[#2c2426]">تغيير الألوان والنمط</h3>
+                  <div>
+                    <p class="text-xs font-bold text-[#5e5154] mb-2">لون المخطط</p>
+                    <div class="flex flex-wrap gap-2">
+                      <button onclick="setTheme('bordeaux')" class="px-3.5 py-2 rounded-xl text-xs font-bold text-white bg-[#6b2737] shadow-sm">أحمر عنابي</button>
+                      <button onclick="setTheme('lavender')" class="px-3.5 py-2 rounded-xl text-xs font-bold text-white bg-[#6d597a] shadow-sm">بنفسجي هادئ</button>
+                      <button onclick="setTheme('yellow')" class="px-3.5 py-2 rounded-xl text-xs font-bold text-white bg-[#9c7a26] shadow-sm">أصفر باستيل</button>
+                      <button onclick="setTheme('pink')" class="px-3.5 py-2 rounded-xl text-xs font-bold text-white bg-[#b56576] shadow-sm">وردي ناعم</button>
+                      <button onclick="setTheme('navy')" class="px-3.5 py-2 rounded-xl text-xs font-bold text-white bg-[#223859] shadow-sm">أزرق كحلي</button>
+                    </div>
+                  </div>
+                  <div>
+                    <p class="text-xs font-bold text-[#5e5154] mb-2">نمط الترويسة (Pattern)</p>
+                    <div class="flex flex-wrap gap-2">
+                      <button onclick="setPattern('plain')" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-[#fcfaf6] border border-theme text-[#3a2f32]">سادة</button>
+                      <button onclick="setPattern('stripes')" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-[#fcfaf6] border border-theme text-[#3a2f32]">مخطط عمودي</button>
+                      <button onclick="setPattern('dots')" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-[#fcfaf6] border border-theme text-[#3a2f32]">منقط</button>
+                      <button onclick="setPattern('grid')" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-[#fcfaf6] border border-theme text-[#3a2f32]">مربعات</button>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- Data & Onboarding -->
+                <section class="bg-white/85 rounded-2xl border border-black/5 p-5 shadow-sm space-y-4">
+                  <h3 class="font-bold text-[#2c2426]">إعدادات البيانات</h3>
+                  <div class="space-y-2.5">
+                    <button onclick="openOnboarding()" class="w-full py-2.5 rounded-xl bg-theme-light text-theme border border-theme text-xs font-bold hover:opacity-90 transition">
+                      إعادة فتح معالج الأهداف والتذكيرات
+                    </button>
+                    <button onclick="showCover()" class="w-full py-2.5 rounded-xl bg-[#fcfaf6] text-[#4f4245] border border-black/10 text-xs font-bold hover:bg-black/5 transition">
+                      تغيير تصميم الغلاف
+                    </button>
+                    <button onclick="openResetModal()" class="w-full py-2.5 rounded-xl bg-red-50 text-red-700 border border-red-200 text-xs font-bold hover:bg-red-100 transition">
+                      إعادة تعيين كل البيانات
+                    </button>
+                  </div>
+                  <p class="text-[11px] text-[#7a6b6f]">يتم حفظ كل تغييراتك تلقائياً في متصفحك (localStorage).</p>
+                </section>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ========================================================= -->
+  <!-- MODALS                                                    -->
+  <!-- ========================================================= -->
+
+  <!-- Onboarding Wizard Modal -->
+  <div id="onboardingModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/40 backdrop-blur-sm p-4">
+    <div class="bg-[#fcfaf6] w-full max-w-lg rounded-3xl shadow-2xl border border-theme p-6 relative animate-fade-in">
+      <button onclick="closeModal('onboardingModal')" class="absolute top-4 left-4 w-8 h-8 rounded-full bg-black/5 text-[#5e5154] flex items-center justify-center text-sm hover:bg-black/10">✕</button>
+
+      <!-- Step 1 -->
+      <div id="onboardStep1" class="space-y-4">
+        <div class="text-center">
+          <span class="text-2xl">⭐</span>
+          <h3 class="font-serif text-2xl font-bold text-theme mt-1">أي حلم هو الأهم الآن؟</h3>
+          <p class="text-xs text-[#7a6b6f] mt-1">اختر الأهداف التي تريد التركيز عليها في 2027</p>
+        </div>
+        <div id="onboardGoalsList" class="space-y-2 max-h-60 overflow-y-auto pr-1"></div>
+        <div class="flex gap-2">
+          <input id="customGoalInput" type="text" placeholder="أضف حلماً أو هدفاً خاصاً..." class="flex-1 text-xs bg-white border border-theme rounded-xl px-3 py-2 focus:outline-none" />
+          <button onclick="addCustomOnboardGoal()" class="px-3.5 py-2 rounded-xl bg-theme-light text-theme border border-theme text-xs font-bold">+ إضافة</button>
+        </div>
+        <button onclick="goOnboardStep(2)" class="w-full py-2.5 rounded-full bg-theme text-white text-sm font-bold shadow-md">التالي</button>
+      </div>
+
+      <!-- Step 2 -->
+      <div id="onboardStep2" class="hidden space-y-4">
+        <div class="text-center">
+          <span class="text-2xl">⏰</span>
+          <h3 class="font-serif text-2xl font-bold text-theme mt-1">تذكيرات يومية صغيرة؟</h3>
+          <p class="text-xs text-[#7a6b6f] mt-1">لمسة واحدة لتفعيل أو إلغاء كل تذكير</p>
+        </div>
+        <div id="onboardRemindersList" class="space-y-2 max-h-64 overflow-y-auto pr-1"></div>
+        <div class="flex gap-2">
+          <button onclick="goOnboardStep(1)" class="w-1/3 py-2.5 rounded-full bg-white border border-theme text-theme text-sm font-bold">السابق</button>
+          <button onclick="finishOnboarding()" class="w-2/3 py-2.5 rounded-full bg-theme text-white text-sm font-bold shadow-md">حفظ والبدء ✨</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add Time Block Modal -->
+  <div id="addBlockModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/40 backdrop-blur-sm p-4">
+    <form onsubmit="submitTimeBlock(event)" class="bg-[#fcfaf6] w-full max-w-sm rounded-3xl shadow-2xl border border-theme p-6 space-y-4 animate-fade-in">
+      <h3 class="font-bold text-theme text-lg">إضافة نشاط للجدول اليومي</h3>
+      <div>
+        <label class="text-xs font-bold text-[#5e5154]">عنوان النشاط</label>
+        <input id="blockTitleInput" type="text" required placeholder="مثلاً: مذاكرة، قراءة، رياضة..." class="w-full mt-1 text-sm bg-white border border-theme rounded-xl px-3 py-2 focus:outline-none" />
+      </div>
+      <div class="grid grid-cols-2 gap-3">
+        <div>
+          <label class="text-xs font-bold text-[#5e5154]">الساعة</label>
+          <select id="blockHourInput" class="w-full mt-1 text-sm bg-white border border-theme rounded-xl px-3 py-2 focus:outline-none"></select>
+        </div>
+        <div>
+          <label class="text-xs font-bold text-[#5e5154]">المدة (دقيقة)</label>
+          <select id="blockDurationInput" class="w-full mt-1 text-sm bg-white border border-theme rounded-xl px-3 py-2 focus:outline-none">
+            <option value="15">15 دقيقة</option>
+            <option value="30" selected>30 دقيقة</option>
+            <option value="45">45 دقيقة</option>
+            <option value="60">60 دقيقة</option>
+            <option value="90">90 دقيقة</option>
+          </select>
+        </div>
+      </div>
+      <div class="flex gap-2 pt-2">
+        <button type="button" onclick="closeModal('addBlockModal')" class="w-1/2 py-2 rounded-full bg-white border border-black/10 text-xs font-bold">إلغاء</button>
+        <button type="submit" class="w-1/2 py-2 rounded-full bg-theme text-white text-xs font-bold">إضافة</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Add Goal Modal -->
+  <div id="addGoalModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/40 backdrop-blur-sm p-4">
+    <form onsubmit="submitNewGoal(event)" class="bg-[#fcfaf6] w-full max-w-sm rounded-3xl shadow-2xl border border-theme p-6 space-y-4 animate-fade-in">
+      <h3 class="font-bold text-theme text-lg">إضافة هدف جديد</h3>
+      <div>
+        <label class="text-xs font-bold text-[#5e5154]">اسم الهدف</label>
+        <input id="goalTitleInput" type="text" required placeholder="مثلاً: إتقان اللغة الإنجليزية" class="w-full mt-1 text-sm bg-white border border-theme rounded-xl px-3 py-2 focus:outline-none" />
+      </div>
+      <div>
+        <label class="text-xs font-bold text-[#5e5154]">أيقونة / إيموجي</label>
+        <input id="goalEmojiInput" type="text" value="✨" class="w-full mt-1 text-sm bg-white border border-theme rounded-xl px-3 py-2 focus:outline-none" />
+      </div>
+      <div>
+        <label class="text-xs font-bold text-[#5e5154]">تركيز هذا الشهر</label>
+        <input id="goalFocusInput" type="text" placeholder="هذا الشهر: تحديد أول خطوة..." class="w-full mt-1 text-sm bg-white border border-theme rounded-xl px-3 py-2 focus:outline-none" />
+      </div>
+      <div class="flex gap-2 pt-2">
+        <button type="button" onclick="closeModal('addGoalModal')" class="w-1/2 py-2 rounded-full bg-white border border-black/10 text-xs font-bold">إلغاء</button>
+        <button type="submit" class="w-1/2 py-2 rounded-full bg-theme text-white text-xs font-bold">حفظ الهدف</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Vision Board Image Modal -->
+  <div id="imageModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/40 backdrop-blur-sm p-4">
+    <div class="bg-[#fcfaf6] w-full max-w-sm rounded-3xl shadow-2xl border border-theme p-6 space-y-4 animate-fade-in">
+      <h3 class="font-bold text-theme text-lg">إضافة صورة إلى لوحتك</h3>
+      <label class="block w-full py-3 rounded-2xl border-2 border-dashed border-theme bg-theme-light/60 text-theme text-center text-xs font-bold cursor-pointer hover:bg-theme-light transition">
+        📁 رفع صورة من جهازك
+        <input type="file" accept="image/*" class="hidden" onchange="handleLocalImageUpload(event)" />
+      </label>
+      <div class="text-center text-xs text-[#7a6b6f]">أو لصق رابط صورة</div>
+      <div class="flex gap-2">
+        <input id="imageUrlInput" type="url" placeholder="https://..." class="flex-1 text-xs bg-white border border-theme rounded-xl px-3 py-2 focus:outline-none" />
+        <button onclick="addVisionImageFromUrl()" class="px-4 py-2 rounded-xl bg-theme text-white text-xs font-bold">إضافة</button>
+      </div>
+      <button onclick="closeModal('imageModal')" class="w-full py-2 rounded-full bg-white border border-black/10 text-xs font-bold">إغلاق</button>
+    </div>
+  </div>
+
+  <!-- Reset Confirmation Modal (NO confirm()) -->
+  <div id="resetModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/40 backdrop-blur-sm p-4">
+    <div class="bg-[#fcfaf6] w-full max-w-xs rounded-3xl shadow-2xl border border-red-200 p-6 text-center space-y-4 animate-fade-in">
+      <h3 class="font-bold text-red-700 text-lg">إعادة تعيين البيانات</h3>
+      <p class="text-xs text-[#5e5154]">هل أنتِ متأكدة من مسح كل التعديلات والعودة للوضع الافتراضي؟</p>
+      <div class="flex gap-2">
+        <button onclick="closeModal('resetModal')" class="w-1/2 py-2 rounded-full bg-white border border-black/10 text-xs font-bold">إلغاء</button>
+        <button onclick="confirmResetAll()" class="w-1/2 py-2 rounded-full bg-red-600 text-white text-xs font-bold">نعم، مسح</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'nour_planner_2027_v1';
+
+    const DEFAULT_STATE = {
+      name: 'نور',
+      cover: 'bordeaux',
+      theme: 'bordeaux',
+      pattern: 'stripes',
+      boardStyle: 0,
+      streak: 1,
+      mood: 4,
+      water: 3,
+      dailyNote: '',
+      steps: [
+        { id: 1, period: 'صباحاً', text: 'مراجعة أهداف 2027 وكتابة نية اليوم', goal: 'تطور مهني', done: false },
+        { id: 2, period: 'ظهراً', text: 'حجز 20 دقيقة للمشي أو التمدد الخفيف', goal: 'لياقة وقوة', done: false },
+        { id: 3, period: 'مساءً', text: 'قراءة صفحة من القرآن أو كتاب ملهم', goal: 'القرب من الله', done: false }
+      ],
+      reminders: [
+        { id: 'r1', time: '07:00', text: 'أذكار الصباح', enabled: true, done: false },
+        { id: 'r2', time: '09:00', text: 'خطوات اليوم الثلاث جاهزة', enabled: true, done: false },
+        { id: 'r3', time: '11:00', text: 'وقت كوب ماء', enabled: true, done: false },
+        { id: 'r4', time: '15:00', text: 'كوب ماء آخر', enabled: true, done: false },
+        { id: 'r5', time: '17:30', text: 'أذكار المساء', enabled: true, done: false },
+        { id: 'r6', time: '21:00', text: 'وقت صفحة من القرآن', enabled: true, done: false }
+      ],
+      habits: [
+        { id: 'h1', label: 'الاستيقاظ قبل 8', days: [true, true, false, false, false, false, false] },
+        { id: 'h2', label: 'حركة 20 دقيقة', days: [false, true, false, false, false, false, false] },
+        { id: 'h3', label: 'الصلاة في وقتها', days: [true, true, true, false, false, false, false] },
+        { id: 'h4', label: 'تعلم شيء جديد', days: [false, false, true, false, false, false, false] }
+      ],
+      schedule: [
+        { id: 's1', hour: '09:00', duration: 30, title: 'ترتيب أولويات اليوم', done: false },
+        { id: 's2', hour: '13:00', duration: 45, title: 'استراحة غداء وهدوء', done: false }
+      ],
+      upcoming: [
+        { id: 'u1', title: 'مراجعة الشهر وبداية عام جديد', date: '31 ديسمبر' },
+        { id: 'u2', title: 'بداية تحدي القراءة 2027', date: '1 يناير' }
+      ],
+      goals: [
+        { id: 'g1', emoji: '📈', title: 'النمو على إنستغرام', progress: 25, focus: 'هذا الشهر: نشر محتوى ثابت بإبداع', selected: true },
+        { id: 'g2', emoji: '✈️', title: 'السفر لمكان جديد', progress: 15, focus: 'هذا الشهر: التخطيط للوجهة والميزانية', selected: true },
+        { id: 'g3', emoji: '💪', title: 'لياقة وقوة', progress: 40, focus: 'هذا الشهر: المشي 20 دقيقة يومياً', selected: true },
+        { id: 'g4', emoji: '🤲', title: 'القرب من الله', progress: 60, focus: 'هذا الشهر: المحافظة على الأذكار', selected: true },
+        { id: 'g5', emoji: '💼', title: 'تطور مهني', progress: 30, focus: 'هذا الشهر: تطوير مهارة جديدة', selected: true }
+      ],
+      visionItems: [
+        { id: 'v1', type: 'text', content: 'هذه سنتي 2027 ✨\nخطوات صغيرة تصنع فرقاً كبيراً', x: 60, y: 70, scale: 1.05, rotate: -3 },
+        { id: 'v2', type: 'sticker', content: '🌸', x: 300, y: 60, scale: 1.2, rotate: 8 },
+        { id: 'v3', type: 'tape', content: '', x: 110, y: 42, scale: 1, rotate: -6 },
+        { id: 'v4', type: 'text', content: 'I always win. 🤍', x: 140, y: 260, scale: 1, rotate: 2 }
+      ]
+    };
+
+    let state = loadState();
+    let selectedVisionId = null;
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return structuredClone(DEFAULT_STATE);
+        return { ...structuredClone(DEFAULT_STATE), ...JSON.parse(raw) };
+      } catch {
+        return structuredClone(DEFAULT_STATE);
+      }
+    }
+
+    function saveState() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      updateProgressUI();
+    }
+
+    function toast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => el.classList.add('hidden'), 2400);
+    }
+
+    /* ==================== SPIRAL GENERATOR ==================== */
+    function renderSpirals() {
+      const coverS = document.getElementById('coverSpiral');
+      const mainS = document.getElementById('mainSpiral');
+      const rings = (n) => Array.from({ length: n }).map(() => `<div class="spiral-ring-vertical"></div>`).join('');
+      if (coverS) coverS.innerHTML = rings(14);
+      if (mainS) mainS.innerHTML = rings(18);
+    }
+
+    /* ==================== COVER & NAVIGATION ==================== */
+    function setCoverStyle(style) {
+      state.cover = style;
+      const cover = document.getElementById('notebookCover');
+      const label = document.getElementById('coverLabel');
+      const navyStitch = document.getElementById('coverNavyStitch');
+      const floralFrame = document.getElementById('coverFloralFrame');
+      const stars = document.getElementById('coverStars');
+
+      cover.className = `cover-${style} relative w-full min-h-[470px] sm:min-h-[520px] rounded-l-3xl rounded-r-xl shadow-2xl border border-white/60 flex flex-col items-center justify-center p-8 transition-all duration-300 overflow-hidden`;
+
+      navyStitch.classList.toggle('hidden', style !== 'navy');
+      floralFrame.classList.toggle('hidden', style !== 'floral');
+      stars.classList.toggle('hidden', style !== 'bordeaux');
+
+      if (style === 'pink-gold') {
+        label.style.borderColor = '#c9a86a';
+      } else if (style === 'navy') {
+        label.style.borderColor = '#ffffff';
+      } else if (style === 'blue-stripes') {
+        label.style.borderColor = '#93abc7';
+      } else if (style === 'floral') {
+        label.style.borderColor = '#b5c2a8';
+      } else {
+        label.style.borderColor = '#6b2737';
+      }
+
+      document.querySelectorAll('.cover-choice').forEach(btn => {
+        btn.classList.toggle('bg-white', btn.dataset.coverBtn === style);
+        btn.classList.toggle('border-theme', btn.dataset.coverBtn === style);
+      });
+
+      saveState();
+    }
+
+    function openPlanner() {
+      document.getElementById('coverScreen').classList.add('hidden');
+      document.getElementById('plannerApp').classList.remove('hidden');
+      renderAll();
+    }
+
+    function showCover() {
+      document.getElementById('plannerApp').classList.add('hidden');
+      document.getElementById('coverScreen').classList.remove('hidden');
+    }
+
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById(`tab-${tabId}`).classList.remove('hidden');
+      document.querySelectorAll('.side-tab').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.tab === tabId);
+      });
+    }
+
+    /* ==================== THEME & PATTERN ==================== */
+    function setTheme(theme) {
+      state.theme = theme;
+      document.body.setAttribute('data-theme', theme);
+      saveState();
+      toast('تم تغيير لون المخطط ✨');
+    }
+
+    function setPattern(pattern) {
+      state.pattern = pattern;
+      const header = document.getElementById('notebookHeader');
+      header.classList.remove('pattern-plain', 'pattern-stripes', 'pattern-dots', 'pattern-grid');
+      header.classList.add(`pattern-${pattern}`);
+      saveState();
+      toast('تم تغيير النمط ✨');
+    }
+
+    /* ==================== PROGRESS RING ==================== */
+    function updateProgressUI() {
+      const totalSteps = state.steps.length;
+      const doneSteps = state.steps.filter(s => s.done).length;
+      const enabledRem = state.reminders.filter(r => r.enabled);
+      const doneRem = enabledRem.filter(r => r.done).length;
+
+      const total = totalSteps + enabledRem.length;
+      const done = doneSteps + doneRem;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+
+      document.getElementById('progressRingPath').setAttribute('stroke-dasharray', `${pct}, 100`);
+      document.getElementById('progressRingText').textContent = `${pct}%`;
+      document.getElementById('progressSummary').textContent = `${doneSteps} من ${totalSteps} خطوات`;
+      document.getElementById('streakCount').textContent = state.streak;
+    }
+
+    /* ==================== TODAY VIEW ==================== */
+    function renderToday() {
+      // 3 Steps
+      const stepsEl = document.getElementById('todayStepsContainer');
+      stepsEl.innerHTML = state.steps.map(step => `
+        <div class="rounded-2xl border ${step.done ? 'bg-theme-light border-theme' : 'bg-white/90 border-black/5'} p-4 shadow-sm transition-all flex flex-col justify-between gap-3">
+          <div class="flex items-start gap-3">
+            <button onclick="toggleStep(${step.id})" class="mt-0.5 w-6 h-6 shrink-0 rounded-full border-2 flex items-center justify-center transition ${step.done ? 'bg-theme border-theme-strong text-white' : 'border-theme bg-white'}">
+              ${step.done ? '✓' : ''}
+            </button>
+            <div class="flex-1 min-w-0">
+              <span class="text-[11px] font-bold text-theme">${step.period}</span>
+              <input type="text" value="${escapeHtml(step.text)}" onchange="editStepText(${step.id}, this.value)"
+                class="w-full mt-0.5 bg-transparent text-sm font-semibold focus:outline-none ${step.done ? 'line-through text-[#7a6b6f]' : 'text-[#2c2426]'}" />
+            </div>
+          </div>
+          <div class="flex items-center justify-between text-[11px]">
+            <span class="px-2.5 py-0.5 rounded-full bg-black/5 text-[#5e5154]">${escapeHtml(step.goal)}</span>
+            ${step.done ? '<span class="font-bold text-theme">تم الإنجاز ✓</span>' : ''}
+          </div>
+        </div>
+      `).join('');
+
+      // Reminders
+      const remEl = document.getElementById('todayRemindersList');
+      const activeRems = state.reminders.filter(r => r.enabled);
+      if (!activeRems.length) {
+        remEl.innerHTML = `<p class="text-xs text-[#7a6b6f] py-4 text-center">لا توجد تذكيرات مفعلة حالياً.</p>`;
+      } else {
+        remEl.innerHTML = activeRems.map(r => `
+          <div onclick="toggleReminder('${r.id}')" class="cursor-pointer flex items-center justify-between px-3 py-2.5 rounded-xl border ${r.done ? 'bg-theme-light/70 border-theme' : 'bg-[#fcfaf6] border-black/5'} hover:border-theme transition">
+            <div class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full border-2 flex items-center justify-center text-[10px] ${r.done ? 'bg-theme border-theme-strong text-white' : 'border-theme bg-white'}">${r.done ? '✓' : ''}</span>
+              <span class="text-xs font-semibold ${r.done ? 'line-through text-[#7a6b6f]' : 'text-[#2c2426]'}">${escapeHtml(r.text)}</span>
+            </div>
+            <span class="text-[11px] font-mono text-[#7a6b6f]">${r.time}</span>
+          </div>
+        `).join('');
+      }
+
+      // Mood
+      const moods = ['😔', '😕', '😐', '🙂', '🥰'];
+      document.getElementById('moodContainer').innerHTML = moods.map((m, idx) => `
+        <button onclick="setMood(${idx})" class="w-9 h-9 rounded-full flex items-center justify-center text-lg transition ${state.mood === idx ? 'bg-theme-light border-2 border-theme-strong scale-110' : 'opacity-60 hover:opacity-100'}">${m}</button>
+      `).join('');
+
+      // Water
+      document.getElementById('waterCountLabel').textContent = `${state.water}/8`;
+      document.getElementById('waterContainer').innerHTML = Array.from({ length: 8 }).map((_, idx) => `
+        <button onclick="setWater(${idx + 1})" class="text-lg transition hover:scale-110 ${idx < state.water ? 'opacity-100' : 'opacity-25 grayscale'}">💧</button>
+      `).join('');
+
+      // Habits
+      document.getElementById('habitsTableBody').innerHTML = state.habits.map(h => `
+        <tr class="border-b border-black/5 last:border-0">
+          <td class="py-2 font-medium text-[#3a2f32] pr-1">${escapeHtml(h.label)}</td>
+          ${h.days.map((val, di) => `
+            <td class="py-2 text-center">
+              <button onclick="toggleHabit('${h.id}', ${di})" class="w-4 h-4 mx-auto rounded-full border flex items-center justify-center text-[9px] transition ${val ? 'bg-theme border-theme-strong text-white' : 'border-black/20 bg-white'}">${val ? '✓' : ''}</button>
+            </td>
+          `).join('')}
+        </tr>
+      `).join('');
+
+      // Note
+      const noteEl = document.getElementById('dailyNoteInput');
+      noteEl.value = state.dailyNote || '';
+      noteEl.oninput = (e) => {
+        state.dailyNote = e.target.value;
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      };
+    }
+
+    function toggleStep(id) {
+      const s = state.steps.find(x => x.id === id);
+      if (!s) return;
+      s.done = !s.done;
+      if (state.steps.every(x => x.done) && state.streak < 7) {
+        state.streak += 1;
+        toast('رائعة يا نور! أكملتِ خطوات اليوم الثلاث 🔥');
+      }
+      saveState();
+      renderToday();
+    }
+
+    function editStepText(id, val) {
+      const s = state.steps.find(x => x.id === id);
+      if (s) { s.text = val; saveState(); }
+    }
+
+    function toggleReminder(id) {
+      const r = state.reminders.find(x => x.id === id);
+      if (r) { r.done = !r.done; saveState(); renderToday(); }
+    }
+
+    function setMood(idx) { state.mood = idx; saveState(); renderToday(); }
+    function setWater(count) { state.water = state.water === count ? count - 1 : count; saveState(); renderToday(); }
+    function toggleHabit(id, dayIdx) {
+      const h = state.habits.find(x => x.id === id);
+      if (h) { h.days[dayIdx] = !h.days[dayIdx]; saveState(); renderToday(); }
+    }
+
+    /* ==================== SCHEDULE ==================== */
+    function renderSchedule() {
+      const hours = [];
+      for (let h = 7; h <= 23; h++) hours.push(`${String(h).padStart(2, '0')}:00`);
+
+      const select = document.getElementById('blockHourInput');
+      if (select) select.innerHTML = hours.map(hr => `<option value="${hr}">${hr}</option>`).join('');
+
+      document.getElementById('scheduleTimeline').innerHTML = hours.map(hr => {
+        const blocks = state.schedule.filter(b => b.hour === hr);
+        return `
+          <div class="flex items-start gap-3 px-4 py-2.5 hover:bg-theme-light/30 transition">
+            <span class="w-12 text-xs font-mono font-bold text-[#7a6b6f] pt-1">${hr}</span>
+            <div class="flex-1 flex flex-wrap gap-2 items-center min-h-[28px]">
+              ${blocks.map(b => `
+                <div class="flex items-center gap-2 px-3 py-1 rounded-xl border text-xs font-semibold ${b.done ? 'bg-theme-light border-theme line-through text-[#7a6b6f]' : 'bg-[#fcfaf6] border-theme text-[#2c2426]'}">
+                  <button onclick="toggleBlock('${b.id}')" class="w-4 h-4 rounded-full border border-theme flex items-center justify-center text-[9px] ${b.done ? 'bg-theme text-white' : 'bg-white'}">${b.done ? '✓' : ''}</button>
+                  <span>${escapeHtml(b.title)}</span>
+                  <span class="text-[10px] text-[#7a6b6f]">(${b.duration}د)</span>
+                  <button onclick="deleteBlock('${b.id}')" class="text-red-400 hover:text-red-600 mr-1">✕</button>
+                </div>
+              `).join('')}
+              <button onclick="openAddBlockModal('${hr}')" class="text-xs text-[#7a6b6f] hover:text-theme px-2 py-0.5 rounded-lg border border-dashed border-black/15">+ إضافة</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openAddBlockModal(hour) {
+      document.getElementById('blockHourInput').value = hour;
+      document.getElementById('blockTitleInput').value = '';
+      openModal('addBlockModal');
+    }
+
+    function submitTimeBlock(e) {
+      e.preventDefault();
+      state.schedule.push({
+        id: 's' + Date.now(),
+        hour: document.getElementById('blockHourInput').value,
+        duration: Number(document.getElementById('blockDurationInput').value),
+        title: document.getElementById('blockTitleInput').value.trim(),
+        done: false
+      });
+      saveState();
+      renderSchedule();
+      closeModal('addBlockModal');
+      toast('تمت إضافة النشاط للجدول ✓');
+    }
+
+    function toggleBlock(id) {
+      const b = state.schedule.find(x => x.id === id);
+      if (b) { b.done = !b.done; saveState(); renderSchedule(); }
+    }
+
+    function deleteBlock(id) {
+      state.schedule = state.schedule.filter(x => x.id !== id);
+      saveState();
+      renderSchedule();
+    }
+
+    /* ==================== WEEK & MONTH ==================== */
+    function renderWeek() {
+      const days = [
+        { l: 'ن', d: 14 }, { l: 'ث', d: 15 }, { l: 'ر', d: 16 },
+        { l: 'خ', d: 17 }, { l: 'ج', d: 18, today: true }, { l: 'س', d: 19 }, { l: 'ح', d: 20 }
+      ];
+      document.getElementById('weeklyStrip').innerHTML = days.map(item => `
+        <div class="rounded-2xl py-3 text-center border transition ${item.today ? 'bg-theme text-white border-theme-strong shadow-md' : 'bg-[#fcfaf6] border-black/5 text-[#4f4245]'}">
+          <div class="text-[11px] opacity-80">${item.l}</div>
+          <div class="text-sm font-bold mt-1">${item.d}</div>
+        </div>
+      `).join('');
+
+      // Dec 2026 starts on Tuesday (index 2 if Sun=0)
+      const grid = document.getElementById('monthlyCalendarGrid');
+      let cells = '';
+      for (let i = 0; i < 2; i++) cells += `<div></div>`;
+      for (let d = 1; d <= 31; d++) {
+        const isToday = d === 18;
+        const isDone = [16, 17].includes(d);
+        cells += `
+          <div class="py-1.5 rounded-xl font-semibold ${isToday ? 'bg-theme text-white shadow-sm' : isDone ? 'bg-theme-light text-theme border border-theme' : 'text-[#4f4245]'}">${d}</div>
+        `;
+      }
+      grid.innerHTML = cells;
+
+      // Upcoming
+      document.getElementById('upcomingEventsList').innerHTML = state.upcoming.map(u => `
+        <div class="flex items-center justify-between px-3.5 py-2.5 rounded-xl bg-[#fcfaf6] border border-black/5 text-xs">
+          <span class="font-semibold text-[#2c2426]">${escapeHtml(u.title)}</span>
+          <div class="flex items-center gap-2">
+            <span class="text-theme font-bold">${escapeHtml(u.date)}</span>
+            <button onclick="deleteUpcoming('${u.id}')" class="text-red-400 hover:text-red-600">✕</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function addUpcomingEvent(e) {
+      e.preventDefault();
+      state.upcoming.push({
+        id: 'u' + Date.now(),
+        title: document.getElementById('newEventTitle').value.trim(),
+        date: document.getElementById('newEventDate').value.trim()
+      });
+      document.getElementById('newEventTitle').value = '';
+      document.getElementById('newEventDate').value = '';
+      saveState();
+      renderWeek();
+    }
+
+    function deleteUpcoming(id) {
+      state.upcoming = state.upcoming.filter(x => x.id !== id);
+      saveState();
+      renderWeek();
+    }
+
+    /* ==================== GOALS ==================== */
+    function renderGoals() {
+      document.getElementById('goalsGrid').innerHTML = state.goals.map(g => `
+        <div class="bg-white/90 rounded-2xl border border-black/5 overflow-hidden shadow-sm flex flex-col">
+          <div class="h-20 bg-theme-light pattern-dots flex items-center justify-center text-4xl relative border-b border-theme">
+            <span>${escapeHtml(g.emoji)}</span>
+            <button onclick="deleteGoal('${g.id}')" class="absolute top-2.5 left-2.5 w-6 h-6 rounded-full bg-white/80 text-[#7a6b6f] hover:text-red-600 text-xs">✕</button>
+          </div>
+          <div class="p-4 flex-1 flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-[#2c2426] text-sm">${escapeHtml(g.title)}</h3>
+              <span class="text-xs font-extrabold text-theme">${g.progress}%</span>
+            </div>
+            <input type="range" min="0" max="100" value="${g.progress}" oninput="updateGoalProgress('${g.id}', this.value)" class="w-full accent-[#6b2737] cursor-pointer" />
+            <input type="text" value="${escapeHtml(g.focus)}" onchange="updateGoalFocus('${g.id}', this.value)"
+              class="text-[11px] text-[#6a5b5e] bg-[#fcfaf6] border border-black/5 rounded-lg px-2.5 py-1.5 focus:outline-none focus:border-theme" />
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openAddGoalModal() { openModal('addGoalModal'); }
+
+    function submitNewGoal(e) {
+      e.preventDefault();
+      state.goals.push({
+        id: 'g' + Date.now(),
+        title: document.getElementById('goalTitleInput').value.trim(),
+        emoji: document.getElementById('goalEmojiInput').value.trim() || '✨',
+        focus: document.getElementById('goalFocusInput').value.trim() || 'هذا الشهر: تحديد أول خطوة',
+        progress: 0,
+        selected: true
+      });
+      saveState();
+      renderGoals();
+      closeModal('addGoalModal');
+      toast('تمت إضافة الهدف بنجاح ✨');
+    }
+
+    function updateGoalProgress(id, val) {
+      const g = state.goals.find(x => x.id === id);
+      if (g) { g.progress = Number(val); saveState(); renderGoals(); }
+    }
+
+    function updateGoalFocus(id, val) {
+      const g = state.goals.find(x => x.id === id);
+      if (g) { g.focus = val; saveState(); }
+    }
+
+    function deleteGoal(id) {
+      state.goals = state.goals.filter(x => x.id !== id);
+      saveState();
+      renderGoals();
+    }
+
+    /* ==================== ONBOARDING ==================== */
+    function openOnboarding(step = 1) {
+      renderOnboardContent();
+      goOnboardStep(step);
+      openModal('onboardingModal');
+    }
+
+    function goOnboardStep(step) {
+      document.getElementById('onboardStep1').classList.toggle('hidden', step !== 1);
+      document.getElementById('onboardStep2').classList.toggle('hidden', step !== 2);
+    }
+
+    function renderOnboardContent() {
+      document.getElementById('onboardGoalsList').innerHTML = state.goals.map(g => `
+        <button onclick="toggleGoalSelect('${g.id}')" class="w-full flex items-center justify-between px-4 py-2.5 rounded-xl border text-sm font-semibold transition ${g.selected ? 'bg-theme-light border-theme-strong text-theme' : 'bg-white border-black/5 text-[#4f4245]'}">
+          <span>${escapeHtml(g.emoji)} ${escapeHtml(g.title)}</span>
+          <span>${g.selected ? '✓' : ''}</span>
+        </button>
+      `).join('');
+
+      document.getElementById('onboardRemindersList').innerHTML = state.reminders.map(r => `
+        <button onclick="toggleReminderEnabled('${r.id}')" class="w-full flex items-center justify-between px-4 py-2.5 rounded-xl border text-xs font-semibold transition ${r.enabled ? 'bg-theme-light border-theme-strong text-theme' : 'bg-white border-black/5 text-[#7a6b6f]'}">
+          <span>${escapeHtml(r.text)}</span>
+          <span class="font-mono">${r.time}</span>
+        </button>
+      `).join('');
+    }
+
+    function toggleGoalSelect(id) {
+      const g = state.goals.find(x => x.id === id);
+      if (g) { g.selected = !g.selected; saveState(); renderOnboardContent(); }
+    }
+
+    function addCustomOnboardGoal() {
+      const inp = document.getElementById('customGoalInput');
+      const val = inp.value.trim();
+      if (!val) return;
+      state.goals.push({ id: 'g' + Date.now(), emoji: '⭐', title: val, progress: 0, focus: 'هذا الشهر: البداية', selected: true });
+      inp.value = '';
+      saveState();
+      renderOnboardContent();
+      renderGoals();
+    }
+
+    function toggleReminderEnabled(id) {
+      const r = state.reminders.find(x => x.id === id);
+      if (r) { r.enabled = !r.enabled; saveState(); renderOnboardContent(); }
+    }
+
+    function finishOnboarding() {
+      closeModal('onboardingModal');
+      renderToday();
+      toast('تم تحديث أهدافك وتذكيراتك بنجاح ✨');
+    }
+
+    /* ==================== VISION BOARD ==================== */
+    const BOARD_STYLES = ['bg-[#fdfaf5] pattern-dots', 'bg-[#f8f1f3] pattern-plain', 'bg-[#f7f4eb] pattern-grid', 'bg-[#eef2f6] pattern-stripes'];
+
+    function renderVisionBoard() {
+      const canvas = document.getElementById('visionCanvas');
+      canvas.className = `relative w-full h-[520px] sm:h-[580px] rounded-3xl border-2 border-dashed border-theme overflow-hidden shadow-inner ${BOARD_STYLES[state.boardStyle % BOARD_STYLES.length]}`;
+
+      const layer = document.getElementById('visionItemsLayer');
+      layer.innerHTML = state.visionItems.map(item => {
+        const isSel = item.id === selectedVisionId;
+        let inner = '';
+        if (item.type === 'image') {
+          inner = `<div class="bg-white p-2 pb-5 rounded-md shadow-lg border border-black/5">
+            <img src="${item.content}" crossorigin="anonymous" class="w-40 h-44 object-cover rounded-sm pointer-events-none" />
+          </div>`;
+        } else if (item.type === 'sticker') {
+          inner = item.content.length <= 2
+            ? `<div class="text-5xl drop-shadow-sm">${item.content}</div>`
+            : `<div class="px-4 py-1.5 rounded-full bg-theme text-white font-serif font-bold text-base shadow-md">${escapeHtml(item.content)}</div>`;
+        } else if (item.type === 'tape') {
+          inner = `<div class="washi-tape w-28 h-6 rounded-sm"></div>`;
+        } else {
+          inner = `<div contenteditable="true" onblur="updateVisionText('${item.id}', this.innerText)" class="bg-white/95 border border-theme px-4 py-2.5 rounded-xl shadow-md text-sm font-bold text-theme whitespace-pre-line text-center min-w-[120px] focus:outline-none">${escapeHtml(item.content)}</div>`;
+        }
+
+        return `
+          <div class="vb-item ${isSel ? 'selected' : ''}" data-id="${item.id}"
+            style="left:${item.x}px; top:${item.y}px; transform: scale(${item.scale}) rotate(${item.rotate}deg); z-index:${isSel ? 50 : 10};"
+            onpointerdown="startDragVisionItem(event, '${item.id}')"
+            onclick="selectVisionItem(event, '${item.id}')">
+            ${inner}
+            <div class="vb-controls absolute -top-9 left-1/2 -translate-x-1/2 bg-[#2c2426] text-white rounded-full px-2 py-1 gap-1.5 text-[11px] shadow-lg items-center whitespace-nowrap">
+              <button onpointerdown="event.stopPropagation()" onclick="transformVisionItem('${item.id}', 'scale', 0.12)" title="تكبير">＋</button>
+              <button onpointerdown="event.stopPropagation()" onclick="transformVisionItem('${item.id}', 'scale', -0.12)" title="تصغير">－</button>
+              <button onpointerdown="event.stopPropagation()" onclick="transformVisionItem('${item.id}', 'rotate', -10)" title="تدوير يمين">↺</button>
+              <button onpointerdown="event.stopPropagation()" onclick="transformVisionItem('${item.id}', 'rotate', 10)" title="تدوير يسار">↻</button>
+              <button onpointerdown="event.stopPropagation()" onclick="deleteVisionItem('${item.id}')" class="text-red-300 font-bold px-1" title="حذف">✕</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    let dragCtx = null;
+    function startDragVisionItem(e, id) {
+      if (e.target.getAttribute('contenteditable') === 'true' && selectedVisionId === id) return;
+      selectedVisionId = id;
+      const item = state.visionItems.find(x => x.id === id);
+      if (!item) return;
+      dragCtx = { id, startX: e.clientX, startY: e.clientY, origX: item.x, origY: item.y };
+      renderVisionBoard();
+
+      window.addEventListener('pointermove', onDragVisionMove);
+      window.addEventListener('pointerup', onDragVisionEnd);
+    }
+
+    function onDragVisionMove(e) {
+      if (!dragCtx) return;
+      const item = state.visionItems.find(x => x.id === dragCtx.id);
+      if (!item) return;
+      item.x = dragCtx.origX + (e.clientX - dragCtx.startX);
+      item.y = dragCtx.origY + (e.clientY - dragCtx.startY);
+      const el = document.querySelector(`.vb-item[data-id="${item.id}"]`);
+      if (el) {
+        el.style.left = item.x + 'px';
+        el.style.top = item.y + 'px';
+      }
+    }
+
+    function onDragVisionEnd() {
+      if (!dragCtx) return;
+      dragCtx = null;
+      saveState();
+      window.removeEventListener('pointermove', onDragVisionMove);
+      window.removeEventListener('pointerup', onDragVisionEnd);
+    }
+
+    function selectVisionItem(e, id) {
+      e.stopPropagation();
+      selectedVisionId = id;
+      renderVisionBoard();
+    }
+
+    function deselectVisionItem(e) {
+      if (e.target.id === 'visionCanvas' || e.target.id === 'visionItemsLayer') {
+        selectedVisionId = null;
+        renderVisionBoard();
+      }
+    }
+
+    function transformVisionItem(id, prop, delta) {
+      const item = state.visionItems.find(x => x.id === id);
+      if (!item) return;
+      if (prop === 'scale') item.scale = Math.max(0.4, Math.min(2.4, Number((item.scale + delta).toFixed(2))));
+      if (prop === 'rotate') item.rotate += delta;
+      saveState();
+      renderVisionBoard();
+    }
+
+    function deleteVisionItem(id) {
+      state.visionItems = state.visionItems.filter(x => x.id !== id);
+      selectedVisionId = null;
+      saveState();
+      renderVisionBoard();
+    }
+
+    function updateVisionText(id, text) {
+      const item = state.visionItems.find(x => x.id === id);
+      if (item) { item.content = text; saveState(); }
+    }
+
+    function toggleStickerPicker() {
+      document.getElementById('stickerPicker').classList.toggle('hidden');
+    }
+
+    function addSticker(content) {
+      state.visionItems.push({ id: 'v' + Date.now(), type: 'sticker', content, x: 100 + Math.random() * 140, y: 100 + Math.random() * 140, scale: 1, rotate: Math.round(Math.random() * 16 - 8) });
+      selectedVisionId = state.visionItems[state.visionItems.length - 1].id;
+      saveState();
+      renderVisionBoard();
+      document.getElementById('stickerPicker').classList.add('hidden');
+    }
+
+    function addVisionText() {
+      state.visionItems.push({ id: 'v' + Date.now(), type: 'text', content: 'اكتبي عبارتك الملهمة هنا', x: 120, y: 160, scale: 1, rotate: 0 });
+      selectedVisionId = state.visionItems[state.visionItems.length - 1].id;
+      saveState();
+      renderVisionBoard();
+    }
+
+    function addWashiTape() {
+      state.visionItems.push({ id: 'v' + Date.now(), type: 'tape', content: '', x: 160, y: 90, scale: 1, rotate: -4 });
+      selectedVisionId = state.visionItems[state.visionItems.length - 1].id;
+      saveState();
+      renderVisionBoard();
+    }
+
+    function cycleBoardStyle() {
+      state.boardStyle = (state.boardStyle + 1) % BOARD_STYLES.length;
+      saveState();
+      renderVisionBoard();
+    }
+
+    function openImageModal() { openModal('imageModal'); }
+
+    function handleLocalImageUpload(e) {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        state.visionItems.push({ id: 'v' + Date.now(), type: 'image', content: reader.result, x: 100, y: 100, scale: 1, rotate: -2 });
+        saveState();
+        renderVisionBoard();
+        closeModal('imageModal');
+        toast('تمت إضافة الصورة بنجاح ✨');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function addVisionImageFromUrl() {
+      const url = document.getElementById('imageUrlInput').value.trim();
+      if (!url) return;
+      state.visionItems.push({ id: 'v' + Date.now(), type: 'image', content: url, x: 120, y: 100, scale: 1, rotate: 2 });
+      document.getElementById('imageUrlInput').value = '';
+      saveState();
+      renderVisionBoard();
+      closeModal('imageModal');
+      toast('تمت إضافة الصورة بنجاح ✨');
+    }
+
+    function saveBoardAsImage() {
+      selectedVisionId = null;
+      renderVisionBoard();
+      toast('جاري تجهيز صورة اللوحة...');
+      setTimeout(() => {
+        html2canvas(document.getElementById('visionCanvas'), { useCORS: true, scale: 2 }).then(canvas => {
+          const link = document.createElement('a');
+          link.download = 'vision-board-2027-nour.png';
+          link.href = canvas.toDataURL('image/png');
+          link.click();
+          toast('تم حفظ لوحتك كصورة! 💖');
+        }).catch(() => toast('يمكنك استخدام لقطة شاشة إذا تعذر تحميل إحدى الصور الخارجية.'));
+      }, 150);
+    }
+
+    /* ==================== MODAL HELPERS & RESET ==================== */
+    function openModal(id) {
+      const m = document.getElementById(id);
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+    function closeModal(id) {
+      const m = document.getElementById(id);
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+    function openResetModal() { openModal('resetModal'); }
+    function confirmResetAll() {
+      localStorage.removeItem(STORAGE_KEY);
+      state = structuredClone(DEFAULT_STATE);
+      saveState();
+      closeModal('resetModal');
+      renderAll();
+      toast('تمت إعادة تعيين المخطط إلى الوضع الافتراضي');
+    }
+
+    function escapeHtml(str = '') {
+      return String(str).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+    }
+
+    function renderAll() {
+      document.body.setAttribute('data-theme', state.theme);
+      setPatternSilent(state.pattern);
+      renderToday();
+      renderSchedule();
+      renderWeek();
+      renderGoals();
+      renderVisionBoard();
+      updateProgressUI();
+    }
+
+    function setPatternSilent(pattern) {
+      const header = document.getElementById('notebookHeader');
+      header.classList.remove('pattern-plain', 'pattern-stripes', 'pattern-dots', 'pattern-grid');
+      header.classList.add(`pattern-${pattern}`);
+    }
+
+    // Boot
+    window.addEventListener('DOMContentLoaded', () => {
+      renderSpirals();
+      setCoverStyle(state.cover);
+      document.body.setAttribute('data-theme', state.theme);
+    });
+  </script>
+</body>
+</html>
